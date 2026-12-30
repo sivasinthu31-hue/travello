@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#071326">
+  <meta name="description" content="Travello — Explore the World. Your Way.">
+  <title>Travello — Your Travel Companion</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">✈</div><div><div class="brand-name">travello<span>.</span></div><div class="tagline">EXPLORE THE WORLD. YOUR WAY.</div></div></div>
+      <button class="icon-btn" id="notifyBtn" aria-label="Notifications">♧</button>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</div>
+        <h1>Where to<br><span>next?</span></h1>
+        <p>Every journey, beautifully planned.</p>
+        <div class="search-wrap"><span>⌕</span><input id="searchInput" placeholder="Search your destinations" aria-label="Search destinations"></div>
+        <div class="hero-orbit">✦</div>
+      </section>
+
+      <section class="stats">
+        <div class="stat"><span class="stat-icon">✈</span><strong id="tripCount">3</strong><small>MY TRIPS</small></div>
+        <div class="stat"><span class="stat-icon gold">▣</span><strong>CAD</strong><small>BASE CURRENCY</small></div>
+        <div class="stat"><span class="stat-icon">◎</span><strong>WORLD</strong><small>TO EXPLORE</small></div>
+      </section>
+
+      <section class="section-head"><div><div class="eyebrow">YOUR JOURNEYS</div><h2>My trips</h2></div><button class="text-btn" id="addTripTop">＋ New trip</button></section>
+      <div class="trip-list" id="tripList"></div>
+
+      <section class="section-head explore-head"><div><div class="eyebrow">ALL IN ONE PLACE</div><h2>Explore Travello</h2></div></section>
+      <div class="feature-grid" id="featureGrid">
+        <button class="feature" data-page="Trip planner"><span>▤</span><b>Trip planner</b><small>Build your itinerary</small></button>
+        <button class="feature" data-page="Tour guides"><span>♙</span><b>Tour guides</b><small>Find local experts</small></button>
+        <button class="feature" data-page="Maps"><span>⌖</span><b>Maps & navigation</b><small>Plan your route</small></button>
+        <button class="feature" data-page="Bookings"><span>✈</span><b>Flights & hotels</b><small>Keep bookings together</small></button>
+        <button class="feature" data-page="Budget"><span>＄</span><b>Budget tracker</b><small>Watch your spending</small></button>
+        <button class="feature" data-page="Documents"><span>▣</span><b>Documents</b><small>Keep travel files handy</small></button>
+        <button class="feature" data-page="Photos"><span>▧</span><b>Travel photos</b><small>Save your memories</small></button>
+        <button class="feature" data-page="Visa info"><span>◎</span><b>Visa information</b><small>Check before you go</small></button>
+        <button class="feature" data-page="Checklist"><span>☑</span><b>Checklist</b><small>Get ready to go</small></button>
+        <button class="feature" data-page="Emergency"><span>＋</span><b>Emergency</b><small>Important contacts</small></button>
+      </div>
+      <p class="disclaimer">Travello is your personal organizer. Confirm visa rules, bookings, routes and emergency details with official providers before travelling.</p>
+    </main>
+
+    <section id="subpage" class="subpage hidden">
+      <button class="back-btn" id="backBtn">← Back</button>
+      <div class="eyebrow">TRAVELLO WORKSPACE</div>
+      <h1 id="pageTitle">Your trip</h1>
+      <div id="pageContent"></div>
+    </section>
+
+    <nav class="bottom-nav">
+      <button class="nav-item active" data-nav="Home"><span>⌂</span><small>Home</small></button>
+      <button class="nav-item" data-nav="Trips"><span>▣</span><small>Trips</small></button>
+      <button class="nav-add" id="navAdd" aria-label="Add trip">＋</button>
+      <button class="nav-item" data-nav="Maps"><span>⌖</span><small>Maps</small></button>
+      <button class="nav-item" data-nav="Profile"><span>♙</span><small>Profile</small></button>
+    </nav>
+  </div>
+
+  <dialog id="tripDialog">
+    <form method="dialog" id="tripForm">
+      <div class="dialog-head"><div><div class="eyebrow">NEW ADVENTURE</div><h2>Create a trip</h2></div><button class="close-btn" value="cancel" aria-label="Close">×</button></div>
+      <label>Destination<input id="destination" required placeholder="e.g. Japan"></label>
+      <label>Travel dates<input id="dates" placeholder="e.g. April 2027"></label>
+      <label>Trip budget (CAD)<input id="tripBudget" type="number" min="0" placeholder="3000"></label>
+      <button class="primary-btn" id="saveTrip" value="default">Create trip</button>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>

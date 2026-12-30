@@ -1,0 +1,17 @@
+{
+  "name": "Travello \u2014 Your Travel Companion",
+  "short_name": "Travello",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071326",
+  "theme_color": "#071326",
+  "description": "Explore the World. Your Way.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
